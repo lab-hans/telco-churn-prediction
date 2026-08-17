@@ -1,0 +1,12 @@
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.pyc
+
+# working backups (dot-prefixed, kept locally only)
+.*_backup_*
+# derived splits — churn_02_prepare.ipynb regenerates them from the raw CSV
+data/X_train.csv
+data/X_test.csv
+data/y_train.csv
+data/y_test.csv
